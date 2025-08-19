@@ -1,0 +1,35 @@
+{
+  "resumes": [
+    {
+      "id": "5a9d",
+      "personalData": {
+        "name": "Anjaly Babu",
+        "jobTitle": "Software Developer",
+        "location": "Kochi",
+        "email": "anjalibabu638@gmail.com",
+        "phoneNumber": "6282809503",
+        "github": "anjalibabu05",
+        "linkedIn": "www.linkedin.com/in/anjaly-babu-843334307",
+        "portfolio": "www.linkedin.com/in/anjaly-babu-843334307"
+      },
+      "education": {
+        "course": "B.tech",
+        "college": "GEC Idukki",
+        "university": "APJ KTU",
+        "location": "IDUKKI",
+        "year": "",
+        "portfolio": "4"
+      },
+      "experience": {
+        "jobrole": "Internship",
+        "company": "Luminar TEchnolab",
+        "location": "Kakkanad ",
+        "duration": "6 months"
+      },
+      "skills": [
+        "React"
+      ],
+      "summary": "B.Tech graduate in Information Technology with a strong foundation in problem-solving and logical thinking, driven by\na passion for mathematics and full stack development. Interested in both frontend and backend technologies, constantly\nexploring new tools to build efficient, scalable, and user-friendly solutions. Seeking opportunities to apply skills in\nreal-world projects and make a meaningful impact."
+    }
+  ]
+}
